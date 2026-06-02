@@ -2,13 +2,13 @@
 
 This is a collection of Vulkan SPIR-V files for testing.
 
-This was created to allow [SPIRV-Hopper](https://github.com/KhronosGroup/Vulkan-ValidationLayers/tree/main/tests/spirv_hopper) to run against a large number of SPIR-V modules in order to tests the Validation Layer's shader validation. This repo was created so GitHub Actions can pull down these files to tests.
+This repo was created so GitHub Actions can pull down these files to tests. (for projects like https://github.com/KhronosGroup/SPIRV-Reflect/)
 
 ## Contents
 
 All these shaders are from various open source projects. `fdupes` was ran to reduce any duplicates
 
-The extra `vulkan` folder is so `spirv-hopper` doesn't try and run against all the `.git` files
+The extra `vulkan` folder is so projects doesn't try and run against all the `.git` files
 
 - SaschaWillemsVulkan
     - There are the shaders from https://github.com/SaschaWillems/Vulkan/
