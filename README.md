@@ -48,3 +48,5 @@ The extra `vulkan` folder is so projects doesn't try and run against all the `.g
     - From https://github.com/NazaraEngine/ShaderLang
     - https://github.com/NazaraEngine/NazaraEngine/tree/main/src/Nazara/Graphics/Resources/Shaders
     - https://github.com/NazaraEngine/NazaraEngine/tree/main/assets/shaders
+- shokado/bento
+    -  All the tests are in https://github.com/shokado/shokado/tree/main/test you can run make -C
